@@ -585,7 +585,7 @@ export function Lab3D() {
           {pendingTerminal && (
             <div className="absolute top-3 left-1/2 -translate-x-1/2 flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#19191b]/90 backdrop-blur-md border border-white/[0.12] shadow-lg text-xs font-mono text-[#ededed] select-none">
               <span className="w-2 h-2 rounded-full bg-[#f59e0b] animate-pulse" />
-              <span>Lead active from {pendingTerminal} — select destination pin</span>
+              <span>Lead active from {pendingTerminal}, select destination pin</span>
               <button
                 onClick={() => setPendingTerminal(null)}
                 className="ml-1 text-[#85858b] hover:text-[#ededed]"

@@ -65,7 +65,7 @@ const frameRaw = meta("unslop-frame") ?? "0 0 960";
 const frame = frameRaw.split(/\s+/).filter(Boolean);
 const [frameX, frameY, frameWidth] = frame.map(Number);
 if (frame.length !== 3 || frame.some((value) => !Number.isFinite(Number(value))) || frameWidth <= 0) {
-  console.error(`unslop-frame must be three numbers, like "0 0 960", with a width above 0 — got "${frameRaw}"`);
+  console.error(`unslop-frame must be three numbers, like "0 0 960", with a width above 0, got "${frameRaw}"`);
   process.exit(1);
 }
 const count = (pattern) => html.match(pattern)?.length ?? 0;
